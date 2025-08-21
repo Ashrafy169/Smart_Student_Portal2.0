@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Marketplace | Smart Classroom Portal</title>
+    <link rel="stylesheet" href="marketplace.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Smart Classroom</span>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
+                    <li><a href="library.html"><i class="fas fa-book"></i> Library</a></li>
+                    <li><a href="schedule.html"><i class="fas fa-calendar-alt"></i> Schedule</a></li>
+                    <li><a href="marketplace.html" class="active"><i class="fas fa-exchange-alt"></i> Marketplace</a></li>
+                    <li><a href="projects.html"><i class="fas fa-users"></i> Group Projects</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="main-header">
+                <div class="header-left">
+                    <h2>Book Marketplace</h2>
+                    <p>Buy and sell textbooks with your classmates</p>
+                </div>
+                <div class="header-right">
+                    <button id="sellBookBtn" class="btn primary-btn">
+                        <i class="fas fa-plus"></i> Sell a Book
+                    </button>
+                    <div class="search-box">
+                        <input type="text" placeholder="Search books..." id="bookSearch">
+                        <i class="fas fa-search"></i>
+                    </div>
+                </div>
+            </header>
+            
+            <div class="marketplace-container">
+                <!-- Filters Section -->
+                <div class="filters-section">
+                    <div class="filter-group">
+                        <label for="categoryFilter">Category:</label>
+                        <select id="categoryFilter">
+                            <option value="all">All Categories</option>
+                            <option value="textbook">Textbooks</option>
+                            <option value="novel">Novels</option>
+                            <option value="reference">Reference</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="priceFilter">Price Range:</label>
+                        <select id="priceFilter">
+                            <option value="all">Any Price</option>
+                            <option value="0-10">Under $10</option>
+                            <option value="10-25">$10 - $25</option>
+                            <option value="25-50">$25 - $50</option>
+                            <option value="50+">Over $50</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="conditionFilter">Condition:</label>
+                        <select id="conditionFilter">
+                            <option value="all">Any Condition</option>
+                            <option value="new">New</option>
+                            <option value="like-new">Like New</option>
+                            <option value="good">Good</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <!-- Books Grid -->
+                <div class="books-grid" id="booksGrid">
+                    <!-- Books will be loaded here by JavaScript -->
+                </div>
+                
+                <!-- Pagination -->
+                <div class="pagination">
+                    <button id="prevPage" disabled><i class="fas fa-chevron-left"></i></button>
+                    <span id="pageIndicator">Page 1 of 3</span>
+                    <button id="nextPage"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Sell Book Modal -->
+    <div id="sellBookModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Sell Your Book</h2>
+            <form id="sellBookForm">
+                <div class="form-group">
+                    <label for="bookTitle">Book Title*</label>
+                    <input type="text" id="bookTitle" required>
+                </div>
+                <div class="form-group">
+                    <label for="bookAuthor">Author*</label>
+                    <input type="text" id="bookAuthor" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="bookCategory">Category*</label>
+                        <select id="bookCategory" required>
+                            <option value="textbook">Textbook</option>
+                            <option value="novel">Novel</option>
+                            <option value="reference">Reference</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="bookCondition">Condition*</label>
+                        <select id="bookCondition" required>
+                            <option value="new">New</option>
+                            <option value="like-new">Like New</option>
+                            <option value="good">Good</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="bookPrice">Price ($)*</label>
+                        <input type="number" id="bookPrice" min="1" step="0.01" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="bookEdition">Edition</label>
+                        <input type="text" id="bookEdition">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="bookDescription">Description*</label>
+                    <textarea id="bookDescription" rows="4" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="bookImages">Upload Photos (Max 3)</label>
+                    <input type="file" id="bookImages" accept="image/*" multiple>
+                    <div class="image-preview" id="imagePreview"></div>
+                </div>
+                <button type="submit" class="btn primary-btn">List Book for Sale</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Book Details Modal -->
+    <div id="bookDetailsModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="bookDetailsContent">
+                <!-- Content will be loaded by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="marketplace.js"></script>
+</body>
+</html>

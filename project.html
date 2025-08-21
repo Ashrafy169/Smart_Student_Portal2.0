@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyCollab - Group Project Collaboration</title>
+    <link rel="stylesheet" href="project.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-users"></i>
+                <span>StudyCollab</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">Messages</a></li>
+                    <li><a href="#">Calendar</a></li>
+                    <li><a href="#">Settings</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="hero">
+            <h1>Collaborate on Group Projects</h1>
+            <p>Work together with your classmates on assignments, share resources, and manage tasks all in one place.</p>
+            <a href="#" class="btn">Create a New Project</a>
+        </div>
+
+        <div class="features">
+            <div class="feature-card">
+                <i class="fas fa-tasks"></i>
+                <h3>Task Management</h3>
+                <p>Assign tasks, set deadlines, and track progress on group projects with our intuitive task management system.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-comments"></i>
+                <h3>Real-time Chat</h3>
+                <p>Communicate with your team members through our integrated chat system. Share ideas and files instantly.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-file-alt"></i>
+                <h3>Document Sharing</h3>
+                <p>Upload, share, and collaborate on documents with version control to keep everyone on the same page.</p>
+            </div>
+        </div>
+
+        <div class="projects">
+            <h2 class="section-title">Your Group Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>Computer Science Project</h3>
+                    <p>Developing a web application for online learning</p>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 75%"></div>
+                        </div>
+                        <span class="progress-text">75% Complete</span>
+                    </div>
+                    <div class="project-members">
+                        <div class="member">JD</div>
+                        <div class="member">SM</div>
+                        <div class="member">AK</div>
+                        <div class="member">+2</div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Physics Research Paper</h3>
+                    <p>Quantum mechanics and its applications</p>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 40%"></div>
+                        </div>
+                        <span class="progress-text">40% Complete</span>
+                    </div>
+                    <div class="project-members">
+                        <div class="member">JD</div>
+                        <div class="member">TP</div>
+                        <div class="member">+3</div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Business Case Study</h3>
+                    <p>Market analysis for tech startup</p>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 90%"></div>
+                        </div>
+                        <span class="progress-text">90% Complete</span>
+                    </div>
+                    <div class="project-members">
+                        <div class="member">JD</div>
+                        <div class="member">RJ</div>
+                        <div class="member">ML</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="chat-container">
+            <div class="chat-header">
+                <h2 class="section-title">Team Chat</h2>
+                <select id="project-select">
+                    <option>Computer Science Project</option>
+                    <option>Physics Research Paper</option>
+                    <option>Business Case Study</option>
+                </select>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message received">
+                    <div class="message-sender">Sarah Miller</div>
+                    <div class="message-content">Hey team, I've finished the research section of the document.</div>
+                    <div class="message-time">10:24 AM</div>
+                </div>
+                <div class="message received">
+                    <div class="message-sender">Alex Kim</div>
+                    <div class="message-content">Great! I'll start working on the implementation this evening.</div>
+                    <div class="message-time">10:31 AM</div>
+                </div>
+                <div class="message sent">
+                    <div class="message-sender">You</div>
+                    <div class="message-content">I've uploaded the design mockups to the shared folder. Please take a look.</div>
+                    <div class="message-time">10:45 AM</div>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="message-input" placeholder="Type your message here...">
+                <button class="btn" id="send-btn">Send</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2023 StudyCollab - Group Project Collaboration Platform</p>
+        </footer>
+    </div>
+
+    <script src="project.js"></script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Schedule | Smart Classroom Portal</title>
+    <link rel="stylesheet" href="schedule.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar Navigation (Same as dashboard) -->
+        <aside class="sidebar">
+            <!-- Copy sidebar content from dashboard.html -->
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="main-header">
+                <div class="header-left">
+                    <h2>Class Schedule</h2>
+                    <p>View your upcoming classes and timetable</p>
+                </div>
+                <div class="header-right">
+                    <div class="week-selector">
+                        <button id="prevWeek"><i class="fas fa-chevron-left"></i></button>
+                        <span id="currentWeek">Week 5: Oct 16-22</span>
+                        <button id="nextWeek"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="view-options">
+                        <button class="view-btn active" data-view="list"><i class="fas fa-list"></i></button>
+                        <button class="view-btn" data-view="calendar"><i class="fas fa-calendar"></i></button>
+                    </div>
+                </div>
+            </header>
+            
+            <div class="schedule-container">
+                <!-- List View -->
+                <div class="list-view active-view">
+                    <div class="schedule-header">
+                        <h3>Your Weekly Schedule</h3>
+                        <button class="btn print-btn"><i class="fas fa-print"></i> Print Schedule</button>
+                    </div>
+                    
+                    <div class="schedule-list">
+                        <!-- Monday -->
+                        <div class="day-schedule">
+                            <div class="day-header">
+                                <h4>Monday</h4>
+                                <span class="date">October 16</span>
+                            </div>
+                            <div class="classes-list">
+                                <div class="class-item">
+                                    <div class="class-info">
+                                        <span class="class-time">08:00 - 09:30</span>
+                                        <h5 class="class-name">Computer Science 101</h5>
+                                        <span class="class-room"><i class="fas fa-map-marker-alt"></i> Room A-205</span>
+                                        <span class="class-instructor"><i class="fas fa-user"></i> Prof. Johnson</span>
+                                    </div>
+                                    <div class="class-actions">
+                                        <button class="btn outline-btn"><i class="fas fa-info-circle"></i> Details</button>
+                                        <button class="btn outline-btn"><i class="fas fa-video"></i> Join Online</button>
+                                    </div>
+                                </div>
+                                
+                                <div class="class-item">
+                                    <div class="class-info">
+                                        <span class="class-time">10:00 - 11:30</span>
+                                        <h5 class="class-name">Mathematics 201</h5>
+                                        <span class="class-room"><i class="fas fa-map-marker-alt"></i> Room B-112</span>
+                                        <span class="class-instructor"><i class="fas fa-user"></i> Prof. Smith</span>
+                                    </div>
+                                    <div class="class-actions">
+                                        <button class="btn outline-btn"><i class="fas fa-info-circle"></i> Details</button>
+                                        <button class="btn outline-btn"><i class="fas fa-video"></i> Join Online</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Tuesday -->
+                        <div class="day-schedule">
+                            <div class="day-header">
+                                <h4>Tuesday</h4>
+                                <span class="date">October 17</span>
+                            </div>
+                            <div class="classes-list">
+                                <div class="class-item">
+                                    <div class="class-info">
+                                        <span class="class-time">09:00 - 10:30</span>
+                                        <h5 class="class-name">Physics 101</h5>
+                                        <span class="class-room"><i class="fas fa-map-marker-alt"></i> Lab B-05</span>
+                                        <span class="class-instructor"><i class="fas fa-user"></i> Prof. Williams</span>
+                                    </div>
+                                    <div class="class-actions">
+                                        <button class="btn outline-btn"><i class="fas fa-info-circle"></i> Details</button>
+                                        <button class="btn outline-btn"><i class="fas fa-video"></i> Join Online</button>
+                                    </div>
+                                </div>
+                                
+                                <div class="class-item">
+                                    <div class="class-info">
+                                        <span class="class-time">13:00 - 14:30</span>
+                                        <h5 class="class-name">Literature 150</h5>
+                                        <span class="class-room"><i class="fas fa-map-marker-alt"></i> Room C-304</span>
+                                        <span class="class-instructor"><i class="fas fa-user"></i> Prof. Davis</span>
+                                    </div>
+                                    <div class="class-actions">
+                                        <button class="btn outline-btn"><i class="fas fa-info-circle"></i> Details</button>
+                                        <button class="btn outline-btn"><i class="fas fa-video"></i> Join Online</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Wednesday to Friday would follow same pattern -->
+                    </div>
+                </div>
+                
+                <!-- Calendar View (Hidden by default) -->
+                <div class="calendar-view">
+                    <div class="calendar-header">
+                        <h3>Calendar View</h3>
+                        <div class="calendar-nav">
+                            <button id="prevMonth" class="btn"><i class="fas fa-chevron-left"></i></button>
+                            <span id="currentMonthYear">Auguest 2025</span>
+                            <button id="nextMonth" class="btn"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                    <div class="calendar">
+                         <div class="calendar-weekdays">
+                            <div>Sun</div>
+                            <div>Mon</div>
+                            <div>Tue</div>
+                            <div>Wed</div>
+                            <div>Thu</div>
+                            <div>Fri</div>
+                            <div>Sat</div>
+                         </div>
+                         <div class="calendar-days" id="calendarDays">
+                         </div>
+                    </div>
+
+                    </div>
+                    <div class="calendar-grid">
+                        <!-- Calendar would be generated by JavaScript -->
+                        <div class="calendar-placeholder">
+                            <i class="fas fa-calendar-alt"></i>
+                            <p>Calendar view would be displayed here</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="schedule.js"></script>
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Results | Smart Classroom Portal</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h1>Smart Classroom</h1>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <div class="user-profile">
+                    <img src="https://ui-avatars.com/api/?name=John+Doe&background=4a6bff&color=fff" alt="User">
+                    <div class="user-info">
+                        <h3>John Doe</h3>
+                        <p>Student ID: S12345</p>
+                    </div>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li>
+                        <a href="dashboard.html">
+                            <i class="fas fa-home"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#library">
+                            <i class="fas fa-book"></i>
+                            <span>Library</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a href="results.html">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>View Results</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="schedule.html">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Class Schedule</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="jobs.html">
+                            <i class="fas fa-briefcase"></i>
+                            <span>Job Portal</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="help.html">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Get Help</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <a href="#" class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Logout</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="main-header">
+                <div class="header-left">
+                    <h2>Academic Results</h2>
+                    <p>View your grades and academic performance</p>
+                </div>
+                <div class="header-right">
+                    <div class="notification">
+                        <i class="fas fa-bell"></i>
+                        <span class="badge">1</span>
+                    </div>
+                    <div class="search-box">
+                        <input type="text" placeholder="Search courses...">
+                        <i class="fas fa-search"></i>
+                    </div>
+                </div>
+            </header>
+            
+            <div class="content-grid">
+                <!-- Semester Selector -->
+                <section class="quick-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background-color: #4a6bff20; color: #4a6bff;">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="stat-info">
+                            <select id="semester-select" class="semester-select">
+                                <option value="spring-2023">Spring 2023</option>
+                                <option value="fall-2023" selected>Fall 2023</option>
+                                <option value="spring-2022">Spring 2022</option>
+                                <option value="fall-2022">Fall 2022</option>
+                            </select>
+                            <p>Current Semester</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background-color: #28a74520; color: #28a745;">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>3.78</h3>
+                            <p>Current GPA</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background-color: #ffc10720; color: #ffc107;">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Dean's List</h3>
+                            <p>Academic Standing</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background-color: #17a2b820; color: #17a2b8;">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>42</h3>
+                            <p>Credits Earned</p>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Results Table -->
+                <section class="upcoming-events">
+                    <h2 class="section-title">Course Results - Fall 2023</h2>
+                    <div class="results-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Course Code</th>
+                                    <th>Course Name</th>
+                                    <th>Credit Hours</th>
+                                    <th>Grade</th>
+                                    <th>Grade Points</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>CS-101</td>
+                                    <td>Introduction to Computer Science</td>
+                                    <td>3</td>
+                                    <td class="grade-a">A</td>
+                                    <td>12.00</td>
+                                    <td><span class="status-completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>MATH-201</td>
+                                    <td>Calculus II</td>
+                                    <td>4</td>
+                                    <td class="grade-b-plus">B+</td>
+                                    <td>13.20</td>
+                                    <td><span class="status-completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>PHYS-101</td>
+                                    <td>University Physics</td>
+                                    <td>4</td>
+                                    <td class="grade-a-minus">A-</td>
+                                    <td>14.80</td>
+                                    <td><span class="status-completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>ENG-105</td>
+                                    <td>Academic Writing</td>
+                                    <td>3</td>
+                                    <td class="grade-a">A</td>
+                                    <td>12.00</td>
+                                    <td><span class="status-completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>CHEM-101</td>
+                                    <td>General Chemistry</td>
+                                    <td>4</td>
+                                    <td class="grade-b">B</td>
+                                    <td>12.00</td>
+                                    <td><span class="status-completed">Completed</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+                
+                <!-- GPA Summary -->
+                <section class="quick-stats">
+                    <div class="stat-card">
+                        <div class="stat-info">
+                            <h3>Semester GPA: 3.78</h3>
+                            <p>Based on 18 credit hours</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-info">
+                            <h3>Cumulative GPA: 3.65</h3>
+                            <p>Based on 42 credit hours</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-info">
+                            <h3>Academic Standing: Good</h3>
+                            <p>Dean's List for Fall 2023</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-info">
+                            <h3>Credits Earned: 42</h3>
+                            <p>Remaining: 78 credits</p>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Grade Distribution -->
+                <section class="upcoming-events">
+                    <h2 class="section-title">Grade Distribution</h2>
+                    <div class="grade-distribution">
+                        <div class="grade-bar-container">
+                            <div class="grade-label">A (4.0)</div>
+                            <div class="grade-bar">
+                                <div class="grade-fill" style="width: 40%; background-color: #28a745;"></div>
+                                <span class="grade-percent">40%</span>
+                            </div>
+                        </div>
+                        <div class="grade-bar-container">
+                            <div class="grade-label">A- (3.7)</div>
+                            <div class="grade-bar">
+                                <div class="grade-fill" style="width: 20%; background-color: #5cb85c;"></div>
+                                <span class="grade-percent">20%</span>
+                            </div>
+                        </div>
+                        <div class="grade-bar-container">
+                            <div class="grade-label">B+ (3.3)</div>
+                            <div class="grade-bar">
+                                <div class="grade-fill" style="width: 15%; background-color: #5bc0de;"></div>
+                                <span class="grade-percent">15%</span>
+                            </div>
+                        </div>
+                        <div class="grade-bar-container">
+                            <div class="grade-label">B (3.0)</div>
+                            <div class="grade-bar">
+                                <div class="grade-fill" style="width: 10%; background-color: #f0ad4e;"></div>
+                                <span class="grade-percent">10%</span>
+                            </div>
+                        </div>
+                        <div class="grade-bar-container">
+                            <div class="grade-label">C+ (2.3)</div>
+                            <div class="grade-bar">
+                                <div class="grade-fill" style="width: 8%; background-color: #ffc107;"></div>
+                                <span class="grade-percent">8%</span>
+                            </div>
+                        </div>
+                        <div class="grade-bar-container">
+                            <div class="grade-label">C (2.0)</div>
+                            <div class="grade-bar">
+                                <div class="grade-fill" style="width: 5%; background-color: #fd7e14;"></div>
+                                <span class="grade-percent">5%</span>
+                            </div>
+                        </div>
+                        <div class="grade-bar-container">
+                            <div class="grade-label">D (1.0)</div>
+                            <div class="grade-bar">
+                                <div class="grade-fill" style="width: 2%; background-color: #dc3545;"></div>
+                                <span class="grade-percent">2%</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="results.js"></script>
+</body>
+</html>

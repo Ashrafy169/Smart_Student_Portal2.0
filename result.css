@@ -1,0 +1,125 @@
+/* Results Page Specific Styles */
+.results-table {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.results-table table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.results-table th, 
+.results-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.results-table th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+    color: var(--dark-color);
+}
+
+.results-table tr:hover {
+    background-color: rgba(74, 107, 255, 0.03);
+}
+
+.grade-a { color: #28a745; font-weight: 600; }
+.grade-a-minus { color: #5cb85c; font-weight: 600; }
+.grade-b-plus { color: #5bc0de; font-weight: 600; }
+.grade-b { color: #f0ad4e; font-weight: 600; }
+.grade-b-minus { color: #ffc107; font-weight: 600; }
+.grade-c-plus { color: #fd7e14; font-weight: 600; }
+.grade-c { color: #ff851b; font-weight: 600; }
+.grade-d { color: #dc3545; font-weight: 600; }
+.grade-f { color: #d9534f; font-weight: 600; }
+
+.status-completed {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.status-in-progress {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.semester-select {
+    border: 1px solid #ddd;
+    border-radius: var(--border-radius);
+    padding: 5px 10px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--dark-color);
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.semester-select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.grade-distribution {
+    margin-top: 20px;
+}
+
+.grade-bar-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.grade-label {
+    width: 100px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.grade-bar {
+    flex: 1;
+    height: 25px;
+    background-color: #f1f1f1;
+    border-radius: 4px;
+    position: relative;
+    overflow: hidden;
+}
+
+.grade-fill {
+    height: 100%;
+    border-radius: 4px;
+}
+
+.grade-percent {
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 12px;
+    color: #fff;
+    text-shadow: 0 0 2px rgba(0,0,0,0.5);
+}
+
+@media (max-width: 768px) {
+    .results-table th, 
+    .results-table td {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+    
+    .grade-label {
+        width: 80px;
+        font-size: 12px;
+    }
+}
